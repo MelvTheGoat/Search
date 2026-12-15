@@ -194,3 +194,39 @@ def import_edits(conn, folder):
         applied += 1
     conn.commit()
     return {"applied": applied, "already_current": skipped, "not_in_database": missing}
+
+
+def restore_from_chunks(conn, folder):
+    """Rebuild data/jobs.db from the chunks the page holds, after a fresh
+    start lost it. Jobs keep their old ids, so letters (which name a job id)
+    still point at the right job, and your status, notes and letter links
+    come back. Jobs already in the database are left alone."""
+    from .models import normalize_url
+    added = kept = 0
+    for f in sorted(Path(folder).glob("*.json")):
+        doc = json.loads(f.read_text(encoding="utf-8"))
+        doc = doc.get("data", doc) if isinstance(doc.get("data"), dict) else doc
+        for j in doc.get("jobs", []):
+            if conn.execute("SELECT 1 FROM jobs WHERE key = ? OR id = ?", (j["k"], j["id"])).fetchone():
+                kept += 1
+                continue
+            cv = f"output/cvs/{j['cvn']}.docx" if j.get("cvn") else None
+            row = {
+                "id": j["id"], "key": j["k"], "url_key": normalize_url(j.get("url")), "apply_url": j.get("url"),
+                "source": j.get("src"), "company": j.get("co"), "title": j.get("t"), "location": j.get("loc"),
+                "country": j.get("ctry") or None, "posted_at": j.get("posted") or None, "level": j.get("lvl"),
+                "stretch": int(bool(j.get("st"))), "location_label": j.get("lab"),
+                "restriction": j.get("rst") or None, "sponsorship": j.get("sp") or None,
+                "sponsorship_evidence": json.dumps([j["spe"]] if j.get("spe") else []),
+                "fit_score": j.get("fit"), "why": j.get("why"), "gaps": json.dumps(j.get("gaps") or []),
+                "top_projects": json.dumps(j.get("proj") or []), "date_found": j.get("df") or None,
+                "status": j.get("status") if j.get("status") in STATUSES else "new",
+                "date_applied": j.get("da") or None, "notes": j.get("notes") or None,
+                "letter_file": j.get("lf") or None, "user_updated_at": j.get("su") or None,
+                "cv_file": cv if cv and (ROOT / cv).exists() else None, "startup": j.get("sup") or None,
+            }
+            conn.execute(f"INSERT INTO jobs ({', '.join(row)}) VALUES ({', '.join('?' * len(row))})",
+                         list(row.values()))
+            added += 1
+    conn.commit()
+    return {"added": added, "already_there": kept}

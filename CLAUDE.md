@@ -57,6 +57,10 @@ the page, and those changes live in the `edits` collection. Follow these
 steps in order, so no change made on the page is lost:
 
 1. If `.venv` is missing, run `bash scripts/setup.sh`.
+   If `data/jobs.db` is missing (a fresh start), first `list` the `chunks`
+   collection with `out_dir: data/page_in`, then run
+   `python hunt.py page-restore data/page_in/chunks`, so letters keep
+   pointing at the right jobs.
 2. Read the page edits: ArtifactData `list` on collection `edits` with
    `out_dir: data/page_in`, then `python hunt.py page-import data/page_in/edits`.
 3. `python hunt.py run`

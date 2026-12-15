@@ -188,6 +188,7 @@ of the online environment blocks them. Cosign needs a login.
 | `python hunt.py list --startups` | Only startup jobs |
 | `python hunt.py page-export` | Write the files that refresh the online page |
 | `python hunt.py page-import <folder>` | Apply status and notes changed on the page |
+| `python hunt.py page-restore <folder>` | Rebuild the database from the page's chunks after a fresh start (keeps job ids, status and letter links) |
 
 A re-run never changes your status, notes, date applied, letter file or the
 date a job was first found.

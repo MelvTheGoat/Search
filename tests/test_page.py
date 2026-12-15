@@ -1,7 +1,7 @@
 import json
 
 from hunt import db
-from hunt.page import export_page, import_edits
+from hunt.page import export_page, import_edits, restore_from_chunks
 
 
 def seed(conn):
@@ -65,3 +65,19 @@ def test_out_of_reach_rules():
     assert "Master" in out_of_reach({**base, "description": "A Master's degree in Computer Science is required."})
     assert out_of_reach({**base, "description": "Bachelor's or Master's degree in Statistics."}) is None
     assert out_of_reach({**base, "description": "A PhD is a plus."}) is None
+
+
+def test_restore_from_page_chunks_keeps_ids_and_status(tmp_path):
+    conn = db.connect(tmp_path / "jobs.db")
+    db.upsert(conn, {"key": "k1", "url_key": "u1", "apply_url": "https://x/1", "company": "Co1", "title": "ML"})
+    conn.commit()
+    export_page(conn, top_open=5, top_near=0, out=tmp_path / "page")
+    conn.execute("UPDATE jobs SET status = 'applied', notes = 'sent' WHERE key = 'k1'")
+    conn.execute("UPDATE jobs SET id = 42 WHERE key = 'k1'")
+    conn.commit()
+    export_page(conn, top_open=5, top_near=0, out=tmp_path / "page")
+    fresh = db.connect(tmp_path / "fresh.db")
+    assert restore_from_chunks(fresh, tmp_path / "page" / "chunks") == {"added": 1, "already_there": 0}
+    row = fresh.execute("SELECT id, status, notes, company FROM jobs WHERE key = 'k1'").fetchone()
+    assert tuple(row) == (42, "applied", "sent", "Co1")
+    assert restore_from_chunks(fresh, tmp_path / "page" / "chunks")["already_there"] == 1

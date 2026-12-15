@@ -242,6 +242,12 @@ def cmd_page_import(args):
     _quiet_export(conn)
 
 
+def cmd_page_restore(args):
+    from .page import restore_from_chunks
+    r = restore_from_chunks(db.connect(), args.folder)
+    print(f"Restored {r['added']} jobs from the page ({r['already_there']} were already in the database)")
+
+
 def cmd_cv(args):
     from .cv import build_all
     built, problems = build_all(db.connect())
@@ -325,6 +331,10 @@ def main(argv=None):
     s = sub.add_parser("page-import", help="apply status and notes changed on the online page")
     s.add_argument("folder", help="folder of edits/<key>.json files")
     s.set_defaults(fn=cmd_page_import)
+
+    s = sub.add_parser("page-restore", help="rebuild the database from the page's chunks after a fresh start")
+    s.add_argument("folder", help="folder of chunks/<id>.json files")
+    s.set_defaults(fn=cmd_page_restore)
 
     s = sub.add_parser("verify-companies", help="check every board in companies.yaml and remove dead ones")
     s.add_argument("--dry-run", action="store_true", help="report only, do not change companies.yaml")
