@@ -101,6 +101,10 @@ def test_discover_merges_lists_and_skips_known_companies(tmp_path, monkeypatch):
     assert [m["name"] for m in data["no_board_found"]] == ["Nowhere"]
     assert S.startup_names()["exa"] == "Breakout List, Next Play"
     assert not S.stale()
+    # Next week Next Play fails: Exa is still kept with its board.
+    assert S.discover(http, log=lambda *a: None, lists=[lambda http, log: []]) == 2
+    by = {s["name"]: s for s in yaml.safe_load((tmp_path / "startups.yaml").read_text())["startups"]}
+    assert by["Exa"]["ats"] == "ashby"
 
 
 def test_startup_jobs_get_their_own_place_on_the_page(tmp_path):

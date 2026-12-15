@@ -1,7 +1,7 @@
 # Startups found by `python hunt.py startups` from the a16z jobs board,
 # the Breakout List, Next Play and the Ramp vendor directory.
 # Made by the tool; it is rebuilt every week, so edit companies.yaml instead.
-updated: '2026-10-06'
+updated: '2026-12-15'
 startups:
 - name: Skydio
   sources:
@@ -9,102 +9,34 @@ startups:
   domain: skydio.com
   ats: ashby
   token: skydio
-- name: Decagon
-  sources:
-  - a16z
-  - Ramp
-  domain: decagon.ai
-  in_companies: true
-- name: ElevenLabs
-  sources:
-  - a16z
-  - Breakout List
-  - Next Play
-  domain: elevenlabs.io
-  in_companies: true
-- name: EliseAI
-  sources:
-  - a16z
-  - Next Play
-  domain: eliseai.com
-  ats: ashby
-  token: eliseai
-- name: Cursor
-  sources:
-  - a16z
-  domain: cursor.com
-  ats: ashby
-  token: cursor
-- name: Headway
-  sources:
-  - a16z
-  domain: headway.co
-  ats: ashby
-  token: headway
-- name: Cresta
-  sources:
-  - a16z
-  domain: cresta.com
-  in_companies: true
-- name: HappyRobot
-  sources:
-  - a16z
-  domain: happyrobot.ai
-  ats: ashby
-  token: happyrobot.ai
-- name: Northwood Space
-  sources:
-  - a16z
-  domain: northwoodspace.io
-  ats: ashby
-  token: northwoodspace
-- name: Replit
-  sources:
-  - a16z
-  domain: replit.com
-  ats: ashby
-  token: replit
-- name: Jeeves
-  sources:
-  - a16z
-  domain: tryjeeves.com
-  ats: lever
-  token: tryjeeves
 - name: Illumio
   sources:
   - a16z
   domain: illumio.com
   ats: ashby
   token: illumio
-- name: Temporal
-  sources:
-  - a16z
-  domain: temporal.io
-  ats: ashby
-  token: temporal
-- name: Exa
+- name: ElevenLabs
   sources:
   - a16z
   - Breakout List
-  domain: exa.ai
-  ats: ashby
-  token: exa
-- name: Mixpanel
+  domain: elevenlabs.io
+  in_companies: true
+- name: Jeeves
   sources:
   - a16z
-  domain: mixpanel.com
-  ats: greenhouse
-  token: mixpanel
-- name: Thinking Machines Lab
+  domain: tryjeeves.com
+  ats: lever
+  token: tryjeeves
+- name: Decagon
   sources:
   - a16z
-  domain: thinkingmachines.ai
-  ats: ashby
-  token: ThinkingMachines
-- name: Benchling
+  - Ramp
+  domain: decagon.ai
+  in_companies: true
+- name: Cresta
   sources:
   - a16z
-  domain: benchling.com
+  domain: cresta.com
   in_companies: true
 - name: SentiLink
   sources:
@@ -112,53 +44,6 @@ startups:
   domain: sentilink.com
   ats: ashby
   token: sentilink
-- name: Abridge
-  sources:
-  - a16z
-  domain: abridge.com
-  in_companies: true
-- name: Volta
-  sources:
-  - a16z
-  domain: volta.com
-  ats: ashby
-  token: volta
-- name: Hippocratic AI
-  sources:
-  - a16z
-  domain: hippocraticai.com
-  ats: ashby
-  token: Hippocratic AI
-- name: Wonderschool
-  sources:
-  - a16z
-  domain: wonderschool.com
-  ats: greenhouse
-  token: wonderschool
-- name: Reducto
-  sources:
-  - a16z
-  domain: reducto.ai
-  ats: ashby
-  token: reducto
-- name: Everlaw
-  sources:
-  - a16z
-  domain: everlaw.com
-  ats: greenhouse
-  token: everlaw
-- name: Heron Power
-  sources:
-  - a16z
-  domain: heronpower.com
-  ats: ashby
-  token: heron-power
-- name: Rillet
-  sources:
-  - a16z
-  domain: rillet.com
-  ats: ashby
-  token: rillet
 - name: fal
   sources:
   - a16z
@@ -166,157 +51,123 @@ startups:
   domain: fal.ai
   ats: ashby
   token: fal-ai
-- name: Hex
+- name: Mixpanel
   sources:
   - a16z
-  domain: hex.tech
-  in_companies: true
-- name: Sardine
-  sources:
-  - a16z
-  domain: sardine.ai
-  in_companies: true
-- name: Yuno
-  sources:
-  - a16z
-  domain: y.uno
-  ats: lever
-  token: yuno
-- name: KoBold Metals
-  sources:
-  - a16z
-  domain: koboldmetals.com
+  domain: mixpanel.com
   ats: greenhouse
-  token: koboldmetals
-- name: Inferact
+  token: mixpanel
+- name: Rillet
   sources:
   - a16z
-  domain: inferact.ai
+  domain: rillet.com
   ats: ashby
-  token: inferact
-- name: Periodic Labs
-  sources:
-  - a16z
-  - Breakout List
-  domain: periodiclabs.ai
-  ats: ashby
-  token: periodic-labs
-- name: Mind Robotics
-  sources:
-  - a16z
-  domain: mindrobotics.com
-  ats: ashby
-  token: mindrobotics
-- name: Thatch Health
-  sources:
-  - a16z
-  domain: thatch.ai
-  ats: greenhouse
-  token: thatch
+  token: rillet
 - name: hyperexponential
   sources:
   - a16z
   domain: hyperexponential.com
   ats: ashby
   token: hyperexponential
-- name: Luma AI
+- name: Cross River Bank
   sources:
   - a16z
-  domain: lumalabs.ai
+  domain: crossriver.com
+  ats: greenhouse
+  token: crossriverbank
+- name: Everlaw
+  sources:
+  - a16z
+  domain: everlaw.com
+  ats: greenhouse
+  token: everlaw
+- name: Hex
+  sources:
+  - a16z
+  domain: hex.tech
+  in_companies: true
+- name: Lio
+  sources:
+  - a16z
+  domain: lio.ai
   ats: ashby
-  token: lumaai
+  token: lio
+- name: HappyRobot
+  sources:
+  - a16z
+  domain: happyrobot.ai
+  ats: ashby
+  token: happyrobot.ai
+- name: Replit
+  sources:
+  - a16z
+  domain: replit.com
+  ats: ashby
+  token: replit
+- name: Tessera Labs
+  sources:
+  - a16z
+  domain: tesseralabs.ai
+  ats: ashby
+  token: tessera-labs
+- name: Sardine
+  sources:
+  - a16z
+  domain: sardine.ai
+  in_companies: true
 - name: Starburst
   sources:
   - a16z
   domain: starburst.io
   in_companies: true
-- name: Air Space Intelligence
+- name: Addi
   sources:
   - a16z
-  domain: airspace-intelligence.com
+  domain: addi.com
   ats: ashby
-  token: airspace-intelligence.com
-- name: Komodo Health
+  token: addi
+- name: Earnin
   sources:
   - a16z
-  domain: komodohealth.com
+  domain: earnin.com
   ats: greenhouse
-  token: komodohealth
-- name: Braintrust
+  token: earnin
+- name: Pylon
   sources:
   - a16z
-  - Breakout List
-  domain: braintrust.dev
+  domain: usepylon.com
   ats: ashby
-  token: Braintrust
+  token: pylon
 - name: Tennr
   sources:
   - a16z
   domain: tennr.com
   ats: ashby
   token: tennr
-- name: Cape
-  sources:
-  - a16z
-  domain: cape.co
-  ats: ashby
-  token: cape
-- name: Neo
-  sources:
-  - a16z
-  domain: neo.ai
-  ats: greenhouse
-  token: neosecurityinc
 - name: Valon
   sources:
   - a16z
-  - Next Play
   domain: valon.ai
   ats: ashby
-  token: valon
+  token: Valon
 - name: Ambient.ai
   sources:
   - a16z
   domain: ambient.ai
   ats: ashby
   token: ambient.ai
-- name: Eve
+- name: Forward
   sources:
   - a16z
-  domain: eve.legal
+  domain: forwardnetworks.com
   ats: greenhouse
-  token: eve
-- name: Gamma.app
+  token: forwardnetworks
+- name: Stuut
   sources:
   - a16z
-  domain: gamma.app
+  domain: stuut.co
   ats: ashby
-  token: gamma
-- name: Formation Bio
-  sources:
-  - a16z
-  domain: formation.bio
-  ats: greenhouse
-  token: formationbio
-- name: Freenome
-  sources:
-  - a16z
-  domain: freenome.com
-  ats: greenhouse
-  token: freenome
-- name: Doppel
-  sources:
-  - a16z
-  domain: doppel.com
-  ats: ashby
-  token: doppel
-- name: Anchorage
-  sources:
-  - a16z
-  domain: anchorage.com
-  ats: lever
-  token: anchorage
-  in_companies: true
+  token: stuut-ai
 - name: Current
   sources:
   - a16z
@@ -328,336 +179,131 @@ startups:
   domain: hebbia.com
   ats: ashby
   token: hebbia-ai
-- name: Stuut
+- name: KoBold Metals
   sources:
   - a16z
-  domain: stuut.co
-  ats: ashby
-  token: stuut-ai
-- name: Tessera Labs
-  sources:
-  - a16z
-  domain: tesseralabs.ai
-  ats: ashby
-  token: tessera-labs
-- name: Kaizen Labs
-  sources:
-  - a16z
-  domain: kaizenlabs.co
-  ats: ashby
-  token: kaizenlabs
-- name: Waymark
-  sources:
-  - a16z
-  domain: waymarkcare.com
+  domain: koboldmetals.com
   ats: greenhouse
-  token: waymark
-- name: Ambience Healthcare
+  token: koboldmetals
+- name: Socket
   sources:
   - a16z
-  domain: ambiencehealthcare.com
+  - Breakout List
+  domain: socket.dev
   ats: ashby
-  token: ambiencehealthcare
-- name: Lightfield
+  token: socket
+- name: Doppel
   sources:
   - a16z
-  - Next Play
-  domain: lightfield.app
+  domain: doppel.com
   ats: ashby
-  token: Lightfield
-- name: Protege
+  token: Doppel
+- name: Envoy
   sources:
   - a16z
-  domain: withprotege.ai
+  domain: envoy.com
   ats: ashby
-  token: protege
-- name: Town
+  token: Envoy
+- name: Crux
   sources:
   - a16z
-  domain: town.com
+  domain: cruxclimate.com
   ats: ashby
-  token: town
-- name: Very Good Security
+  token: cruxclimate
+- name: Pindrop
   sources:
   - a16z
-  domain: verygoodsecurity.com
-  ats: lever
-  token: verygoodsecurity
-- name: Arena
-  sources:
-  - a16z
-  domain: arena.ai
-  ats: ashby
-  token: arena
-- name: Pylon
-  sources:
-  - a16z
-  domain: usepylon.com
-  ats: ashby
-  token: pylon
-- name: Pave
-  sources:
-  - a16z
-  domain: pave.com
+  domain: pindrop.com
   ats: greenhouse
-  token: paveakatroveinformationtechnologies
-- name: Salient
-  sources:
-  - a16z
-  domain: trysalient.com
-  ats: ashby
-  token: salient
-- name: Forward
-  sources:
-  - a16z
-  domain: forwardnetworks.com
-  ats: greenhouse
-  token: forwardnetworks
-- name: Lassie
-  sources:
-  - a16z
-  domain: lassie.ai
-  ats: ashby
-  token: lassie
-- name: Rune Technologies
-  sources:
-  - a16z
-  domain: runetech.co
-  ats: ashby
-  token: runetech
-- name: Telepatia AI
-  sources:
-  - a16z
-  domain: telepatia.ai
-  ats: ashby
-  token: telepatia
-- name: Camber
-  sources:
-  - a16z
-  domain: camber.health
-  ats: ashby
-  token: camber
-- name: Lio
-  sources:
-  - a16z
-  domain: lio.ai
-  ats: ashby
-  token: lio
-- name: Ultima Genomics
-  sources:
-  - a16z
-  domain: ultimagenomics.com
-  ats: greenhouse
-  token: ultimagenomics
-- name: Clutch
-  sources:
-  - a16z
-  domain: withclutch.com
-  ats: ashby
-  token: withclutch
-- name: Counsel Health
-  sources:
-  - a16z
-  domain: counselhealth.com
-  ats: ashby
-  token: counsel
+  token: pindropsecurity
 - name: Endra
   sources:
   - a16z
   domain: endra.ai
   ats: ashby
   token: endra
-- name: Gimlet Labs
+- name: Yubico
   sources:
   - a16z
-  domain: gimletlabs.ai
+  domain: yubico.com
+  ats: greenhouse
+  token: yubico
+- name: Sphere
+  sources:
+  - a16z
+  domain: getsphere.com
   ats: ashby
-  token: gimlet
+  token: sphere
+- name: Town
+  sources:
+  - a16z
+  domain: town.com
+  ats: ashby
+  token: town
 - name: Wrapbook
   sources:
   - a16z
   domain: wrapbook.com
   ats: ashby
   token: wrapbook
-- name: Character.AI
+- name: Eve
   sources:
   - a16z
-  domain: character.ai
+  domain: eve.legal
+  ats: greenhouse
+  token: eve
+- name: Pave
+  sources:
+  - a16z
+  domain: pave.com
+  ats: greenhouse
+  token: paveakatroveinformationtechnologies
+- name: Labelbox
+  sources:
+  - a16z
+  domain: labelbox.com
   in_companies: true
-- name: Convex
+- name: Lassie
   sources:
   - a16z
-  domain: convex.dev
+  domain: lassie.ai
   ats: ashby
-  token: convex-dev
-- name: Hilbert
-  sources:
-  - a16z
-  domain: hilberts.ai
-  ats: ashby
-  token: hilberts
-- name: Insitro
-  sources:
-  - a16z
-  domain: insitro.com
-  in_companies: true
-- name: Mintlify
-  sources:
-  - a16z
-  domain: mintlify.com
-  ats: ashby
-  token: Mintlify
-- name: Mirage
-  sources:
-  - a16z
-  domain: mirage.app
-  ats: ashby
-  token: mirage
-- name: Mirendil
-  sources:
-  - a16z
-  domain: mirendil.com
-  ats: ashby
-  token: mirendil
-- name: PlanetScale
-  sources:
-  - a16z
-  domain: planetscale.com
-  ats: greenhouse
-  token: planetscale
-- name: AKASA
-  sources:
-  - a16z
-  domain: akasa.com
-  ats: ashby
-  token: AKASA
-- name: Bayesian Health
-  sources:
-  - a16z
-  domain: bayesianhealth.com
-  ats: ashby
-  token: bayesianhealth
-- name: Cedar
-  sources:
-  - a16z
-  domain: cedar.com
-  ats: ashby
-  token: cedar
-- name: Ease Health
-  sources:
-  - a16z
-  domain: easehealth.com
-  ats: ashby
-  token: ease-health
-- name: Krea
-  sources:
-  - a16z
-  domain: krea.ai
-  ats: ashby
-  token: krea
-- name: Prosper AI
-  sources:
-  - a16z
-  domain: getprosper.ai
-  ats: ashby
-  token: prosper-ai
-- name: Vesta
-  sources:
-  - a16z
-  domain: usevesta.com
-  ats: ashby
-  token: vesta
-- name: 11x
-  sources:
-  - a16z
-  - Ramp
-  domain: 11x.ai
-  ats: ashby
-  token: 11x
-- name: Adaptive
-  sources:
-  - a16z
-  domain: adaptive.build
-  ats: ashby
-  token: Adaptive
-- name: Descript
-  sources:
-  - a16z
-  domain: descript.com
-  ats: greenhouse
-  token: descript
-- name: FurtherAI
-  sources:
-  - a16z
-  domain: furtherai.com
-  ats: ashby
-  token: furtherai
-- name: Inceptive
-  sources:
-  - a16z
-  domain: inceptive.life
-  ats: greenhouse
-  token: inceptive
-- name: Probook
-  sources:
-  - a16z
-  domain: probook.ai
-  ats: ashby
-  token: probook
+  token: lassie
 - name: Raspberry AI
   sources:
   - a16z
   domain: raspberry.ai
   ats: ashby
   token: raspberry
-- name: Sequence
+- name: Very Good Security
   sources:
   - a16z
-  domain: sequencehq.com
-  ats: ashby
-  token: sequence
-- name: World Labs
-  sources:
-  - a16z
-  domain: worldlabs.ai
-  ats: ashby
-  token: worldlabs
-- name: Adaptive Security
-  sources:
-  - a16z
-  domain: adaptivesecurity.com
-  ats: ashby
-  token: adaptivesecurity
-- name: Method
-  sources:
-  - a16z
-  domain: methodfi.com
-  ats: ashby
-  token: method
-- name: Resend
-  sources:
-  - a16z
-  domain: resend.com
-  ats: ashby
-  token: resend
-- name: SnapLogic
-  sources:
-  - a16z
-  domain: snaplogic.com
+  domain: verygoodsecurity.com
   ats: lever
-  token: snaplogic
-- name: Sourcegraph
+  token: verygoodsecurity
+- name: Character.AI
   sources:
   - a16z
-  domain: sourcegraph.com
-  ats: greenhouse
-  token: sourcegraph91
-- name: ZeroMark
+  domain: character.ai
+  in_companies: true
+- name: Moment
   sources:
   - a16z
-  domain: zeromark.com
+  domain: withmoment.com
   ats: ashby
-  token: Zeromark
+  token: moment
+- name: Salient
+  sources:
+  - a16z
+  domain: trysalient.com
+  ats: ashby
+  token: salient
+- name: Tako
+  sources:
+  - a16z
+  domain: usetako.com
+  ats: ashby
+  token: tako
 - name: Alluxio
   sources:
   - a16z
@@ -670,250 +316,197 @@ startups:
   domain: boku.com
   ats: greenhouse
   token: boku
-- name: Chariot Defense
+- name: Lightfield
   sources:
   - a16z
-  domain: chariotdefense.com
-  ats: greenhouse
-  token: chariotdefense
-- name: Glimpse
-  sources:
-  - a16z
-  domain: tryglimpse.com
+  domain: lightfield.app
   ats: ashby
-  token: glimpse
-- name: Labelbox
-  sources:
-  - a16z
-  domain: labelbox.com
-  in_companies: true
-- name: Method Security
-  sources:
-  - a16z
-  domain: method.security
-  ats: ashby
-  token: method.security
-- name: OpenEvidence
-  sources:
-  - a16z
-  - Breakout List
-  domain: openevidence.com
-  ats: ashby
-  token: openevidence
-- name: The Horowitz Andreessen Academy (HAA)
-  sources:
-  - a16z
-  domain: theacademysf.com
-  ats: ashby
-  token: theacademysf
-- name: Truemed
-  sources:
-  - a16z
-  domain: truemed.com
-  ats: ashby
-  token: truemed
-- name: Unlimited Industries
-  sources:
-  - a16z
-  domain: unlimitedindustries.com
-  ats: ashby
-  token: unlimitedindustries
-- name: Backstory
-  sources:
-  - a16z
-  domain: backstory.ai
-  ats: lever
-  token: people-ai
-- name: Hedra
-  sources:
-  - a16z
-  domain: hedra.com
-  ats: ashby
-  token: hedra
-- name: Inductive Bio
-  sources:
-  - a16z
-  domain: inductive.bio
-  ats: ashby
-  token: inductive-bio
-- name: Mirelo AI
-  sources:
-  - a16z
-  domain: mirelo.ai
-  ats: ashby
-  token: mirelo
-- name: Compound
-  sources:
-  - a16z
-  domain: compound.finance
-  ats: ashby
-  token: compound
-- name: Concourse
-  sources:
-  - a16z
-  domain: concourse.co
-  ats: ashby
-  token: concourse
-- name: Infinitus
-  sources:
-  - a16z
-  domain: infinitus.ai
-  ats: ashby
-  token: infinitus
-- name: Midstream Health
-  sources:
-  - a16z
-  domain: midstream.health
-  ats: ashby
-  token: midstream
-- name: Odyssey
-  sources:
-  - a16z
-  domain: withodyssey.com
-  ats: ashby
-  token: odyssey
-- name: OfferUp
-  sources:
-  - a16z
-  domain: offerup.com
-  ats: greenhouse
-  token: offerup
-- name: Sprig
-  sources:
-  - a16z
-  domain: sprig.com
-  ats: ashby
-  token: sprig
-- name: Vals AI
-  sources:
-  - a16z
-  domain: vals.ai
-  ats: ashby
-  token: vals-ai
-- name: ekarobotics
-  sources:
-  - a16z
-  domain: ekarobotics.com
-  ats: ashby
-  token: ekarobotics
-- name: Alleviate Health
-  sources:
-  - a16z
-  domain: alleviatehealth.care
-  ats: ashby
-  token: alleviatehealth
-- name: Apollo
-  sources:
-  - a16z
-  domain: apollographql.com
-  ats: ashby
-  token: apollo-graphql
-- name: Black Ore Technologies
-  sources:
-  - a16z
-  domain: blackore.ai
-  ats: greenhouse
-  token: blackoretechnologiesinc
-- name: Keycard
-  sources:
-  - a16z
-  domain: keycard.ai
-  ats: ashby
-  token: keycard-labs
-- name: Netlify
-  sources:
-  - a16z
-  domain: netlify.com
-  ats: greenhouse
-  token: netlify
-- name: Pryzm
-  sources:
-  - a16z
-  domain: pryzm.io
-  ats: ashby
-  token: pryzm
-- name: Relace
-  sources:
-  - a16z
-  domain: relace.ai
-  ats: ashby
-  token: relace
-- name: Rigup
-  sources:
-  - a16z
-  domain: rigup.com
-  ats: greenhouse
-  token: rigup
-- name: Sky Mavis
-  sources:
-  - a16z
-  domain: skymavis.com
-  ats: ashby
-  token: skymavis
-- name: Zuma
-  sources:
-  - a16z
-  domain: getzuma.com
-  ats: lever
-  token: getzuma
-- name: Asimov
-  sources:
-  - a16z
-  domain: asimov.com
-  ats: ashby
-  token: asimov
-- name: Belong
-  sources:
-  - a16z
-  domain: belonghome.com
-  ats: workable
-  token: belong-6
-- name: CX2
-  sources:
-  - a16z
-  domain: cx2.com
-  ats: lever
-  token: cx2
-- name: Petual
-  sources:
-  - a16z
-  domain: petual.ai
-  ats: ashby
-  token: petual
-- name: Pinecone
-  sources:
-  - a16z
-  domain: pinecone.io
-  in_companies: true
-- name: Quora
-  sources:
-  - a16z
-  domain: quora.com
-  in_companies: true
-- name: Rasa
-  sources:
-  - a16z
-  domain: rasa.com
-  ats: ashby
-  token: rasa
-- name: Uniswap
-  sources:
-  - a16z
-  domain: uniswap.org
-  ats: ashby
-  token: uniswap
-- name: Vantage
-  sources:
-  - a16z
-  domain: vantage.sh
-  ats: ashby
-  token: vantage
+  token: Lightfield
 - name: Branch.co
   sources:
   - a16z
   domain: branch.co
   ats: greenhouse
   token: branch
+- name: Clutch
+  sources:
+  - a16z
+  domain: withclutch.com
+  ats: ashby
+  token: withclutch
+- name: Greenlight
+  sources:
+  - a16z
+  domain: greenlightcard.com
+  ats: lever
+  token: greenlight
+- name: gooddata.ai
+  sources:
+  - a16z
+  domain: gooddata.ai
+  ats: ashby
+  token: gooddata
+- name: 11x
+  sources:
+  - a16z
+  - Ramp
+  domain: 11x.ai
+  ats: ashby
+  token: 11x
+- name: Black Ore Technologies
+  sources:
+  - a16z
+  domain: blackore.ai
+  ats: greenhouse
+  token: blackoretechnologiesinc
+- name: EngFlow
+  sources:
+  - a16z
+  domain: engflow.com
+  ats: ashby
+  token: engflow
+- name: Method
+  sources:
+  - a16z
+  domain: methodfi.com
+  ats: ashby
+  token: method
+- name: Petual
+  sources:
+  - a16z
+  domain: petual.ai
+  ats: ashby
+  token: petual
+- name: SnapLogic
+  sources:
+  - a16z
+  domain: snaplogic.com
+  ats: lever
+  token: snaplogic
+- name: Sola
+  sources:
+  - a16z
+  domain: sola.ai
+  ats: ashby
+  token: sola
+- name: Vesta
+  sources:
+  - a16z
+  domain: usevesta.com
+  ats: ashby
+  token: vesta
+- name: Convex
+  sources:
+  - a16z
+  domain: convex.dev
+  ats: ashby
+  token: convex-dev
+- name: Pinecone
+  sources:
+  - a16z
+  domain: pinecone.io
+  in_companies: true
+- name: Sourcegraph
+  sources:
+  - a16z
+  domain: sourcegraph.com
+  ats: greenhouse
+  token: sourcegraph91
+- name: Camber
+  sources:
+  - a16z
+  domain: camber.health
+  ats: ashby
+  token: camber
+- name: FurtherAI
+  sources:
+  - a16z
+  domain: furtherai.com
+  ats: ashby
+  token: furtherai
+- name: ModernFi
+  sources:
+  - a16z
+  domain: modernfi.com
+  ats: ashby
+  token: modernfi
+- name: Setpoint.io
+  sources:
+  - a16z
+  domain: setpoint.io
+  ats: greenhouse
+  token: setpoint
+- name: Sprig
+  sources:
+  - a16z
+  domain: sprig.com
+  ats: ashby
+  token: sprig
+- name: Adaptive
+  sources:
+  - a16z
+  domain: adaptive.build
+  ats: ashby
+  token: Adaptive
+- name: Apollo
+  sources:
+  - a16z
+  domain: apollographql.com
+  ats: ashby
+  token: apollo-graphql
+- name: Concourse
+  sources:
+  - a16z
+  domain: concourse.co
+  ats: ashby
+  token: concourse
+- name: Motherduck
+  sources:
+  - a16z
+  domain: motherduck.com
+  in_companies: true
+- name: Titan
+  sources:
+  - a16z
+  domain: titanvest.com
+  ats: ashby
+  token: titan
+- name: Flock Homes
+  sources:
+  - a16z
+  domain: flockhomes.com
+  ats: greenhouse
+  token: flockhomes
+- name: Glimpse
+  sources:
+  - a16z
+  domain: tryglimpse.com
+  ats: ashby
+  token: glimpse
+- name: Material Security
+  sources:
+  - a16z
+  domain: material.security
+  ats: ashby
+  token: materialsecurity
+- name: Backstory
+  sources:
+  - a16z
+  domain: backstory.ai
+  ats: lever
+  token: people-ai
+- name: PlanetScale
+  sources:
+  - a16z
+  domain: planetscale.com
+  ats: greenhouse
+  token: planetscale
+- name: Probook
+  sources:
+  - a16z
+  domain: probook.ai
+  ats: ashby
+  token: probook
 - name: Chestnut
   sources:
   - a16z
@@ -926,232 +519,168 @@ startups:
   domain: cluely.com
   ats: ashby
   token: cluely
-- name: End Game
+- name: NX
   sources:
   - a16z
-  domain: end.gg
-  ats: ashby
-  token: endgame
-- name: Improbable
-  sources:
-  - a16z
-  domain: improbable.io
-  in_companies: true
-- name: Magic Leap
-  sources:
-  - a16z
-  domain: magicleap.com
+  domain: nx.app
   ats: greenhouse
-  token: magicleap
-- name: Octant Bio
+  token: networkoptix
+- name: Netlify
   sources:
   - a16z
-  domain: octant.bio
+  domain: netlify.com
   ats: greenhouse
-  token: octantbio
-- name: Roebling
-  sources:
-  - a16z
-  domain: roebling.co
-  ats: ashby
-  token: roebling
-- name: Sola
-  sources:
-  - a16z
-  domain: sola.ai
-  ats: ashby
-  token: sola
-- name: gooddata.ai
-  sources:
-  - a16z
-  domain: gooddata.ai
-  ats: ashby
-  token: gooddata
-- name: Backbone Systems
-  sources:
-  - a16z
-  domain: backbonesystems.ai
-  ats: ashby
-  token: backbone
-- name: CFO.ai
-  sources:
-  - a16z
-  domain: runway.cfo.ai
-  ats: ashby
-  token: Runway
-- name: Dyno Therapeutics
-  sources:
-  - a16z
-  domain: dynotx.com
-  ats: greenhouse
-  token: dynotherapeutics
-- name: Leona Health
-  sources:
-  - a16z
-  domain: leona.health
-  ats: ashby
-  token: leona
-- name: Maven
-  sources:
-  - a16z
-  domain: maven.com
-  ats: ashby
-  token: maven
-- name: Motherduck
-  sources:
-  - a16z
-  domain: motherduck.com
-  in_companies: true
-- name: Promise
-  sources:
-  - a16z
-  domain: promisestudios.com
-  ats: ashby
-  token: promise-studios
-- name: Runta
-  sources:
-  - a16z
-  domain: runta.com
-  ats: ashby
-  token: runta
-- name: Slingshot AI
-  sources:
-  - a16z
-  domain: slingshot.xyz
-  ats: ashby
-  token: SlingshotAI
-- name: SuperApp
-  sources:
-  - a16z
-  domain: instabase.com
-  ats: greenhouse
-  token: instabase
-- name: UpSmith
-  sources:
-  - a16z
-  domain: upsmith.com
-  ats: workable
-  token: upsmith-1
-- name: Wingspan
-  sources:
-  - a16z
-  domain: wingspan.app
-  ats: greenhouse
-  token: wingspan
-- name: Charthop
-  sources:
-  - a16z
-  domain: charthop.com
-  ats: ashby
-  token: ChartHop
-- name: Ferry Health
-  sources:
-  - a16z
-  domain: ferry.health
-  ats: ashby
-  token: ferryhealth
-- name: Material Security
-  sources:
-  - a16z
-  domain: material.security
-  ats: ashby
-  token: materialsecurity
-- name: Mem
-  sources:
-  - a16z
-  domain: mem.ai
-  ats: ashby
-  token: mem.ai
-- name: OpenSea
-  sources:
-  - a16z
-  domain: opensea.io
-  ats: ashby
-  token: OpenSea
+  token: netlify
 - name: Payrails
   sources:
   - a16z
   domain: payrails.com
   ats: ashby
   token: payrails
-- name: Universal
+- name: Propel
   sources:
   - a16z
-  domain: universal.xyz
+  domain: propel.app
+  ats: ashby
+  token: propel
+- name: Rigup
+  sources:
+  - a16z
+  domain: rigup.com
   ats: greenhouse
-  token: universal
+  token: rigup
+- name: Sequence
+  sources:
+  - a16z
+  domain: sequencehq.com
+  ats: ashby
+  token: sequence
+- name: Vantage
+  sources:
+  - a16z
+  domain: vantage.sh
+  ats: ashby
+  token: vantage
 - name: WorkBoard
   sources:
   - a16z
   domain: workboard.com
   ats: greenhouse
   token: workboard
-- name: Azra Games
+- name: CFO.ai
   sources:
   - a16z
-  domain: azragames.com
+  domain: runway.cfo.ai
+  ats: ashby
+  token: Runway
+- name: SuperApp
+  sources:
+  - a16z
+  domain: instabase.com
   ats: greenhouse
-  token: azragames
-- name: Backflip AI
+  token: instabase
+- name: Svix
   sources:
   - a16z
-  domain: backflip.ai
+  domain: svix.com
   ats: ashby
-  token: backflip.ai
-- name: Carry1st
+  token: svix
+- name: Charthop
   sources:
   - a16z
-  domain: carry1st.com
-  ats: workable
-  token: carry1st
-- name: Formation
-  sources:
-  - a16z
-  domain: formation.dev
+  domain: charthop.com
   ats: ashby
-  token: formation
+  token: ChartHop
+- name: Clerk
+  sources:
+  - a16z
+  domain: clerk.com
+  ats: ashby
+  token: Clerk
+- name: Ideogram
+  sources:
+  - a16z
+  domain: ideogram.ai
+  ats: ashby
+  token: Ideogram
+- name: Imply
+  sources:
+  - a16z
+  domain: imply.io
+  ats: greenhouse
+  token: imply
+- name: Inngest
+  sources:
+  - a16z
+  domain: inngest.com
+  ats: ashby
+  token: inngest
+- name: Larridin
+  sources:
+  - a16z
+  domain: larridin.com
+  ats: ashby
+  token: larridin
+- name: Mem
+  sources:
+  - a16z
+  domain: mem.ai
+  ats: ashby
+  token: mem.ai
+- name: Rasa
+  sources:
+  - a16z
+  domain: rasa.com
+  ats: ashby
+  token: Rasa
+- name: Roebling
+  sources:
+  - a16z
+  domain: roebling.co
+  ats: ashby
+  token: roebling
+- name: Stacker
+  sources:
+  - a16z
+  domain: stackerhq.com
+  ats: ashby
+  token: stacker
+- name: AnyRoad
+  sources:
+  - a16z
+  domain: anyroad.com
+  ats: lever
+  token: anyroad
 - name: Kinter
   sources:
   - a16z
   domain: kinter.ai
   ats: lever
   token: kinter
+- name: LTSE Services, Inc.
+  sources:
+  - a16z
+  domain: ltse.com
+  ats: greenhouse
+  token: ltse
+- name: Matik
+  sources:
+  - a16z
+  domain: matik.io
+  ats: greenhouse
+  token: matik
 - name: Mux
   sources:
   - a16z
   domain: mux.com
   ats: ashby
   token: mux
-- name: Pahdo Labs
+- name: Yuno
   sources:
   - a16z
-  domain: pahdolabs.com
-  ats: ashby
-  token: pahdo
-- name: Rezo Therapeutics
-  sources:
-  - a16z
-  domain: rezotx.com
+  domain: y.uno
   ats: lever
-  token: rezotx
-- name: Rutter
-  sources:
-  - a16z
-  domain: rutterapi.com
-  ats: ashby
-  token: rutter
-- name: Uplift
-  sources:
-  - a16z
-  domain: uplift.us
-  ats: greenhouse
-  token: uplift
-- name: Vitally
-  sources:
-  - a16z
-  domain: vitally.io
-  ats: ashby
-  token: vitally
+  token: yuno
 - name: Aaru
   sources:
   - Breakout List
@@ -1186,12 +715,18 @@ startups:
   - Breakout List
   domain: condu.it
   ats: ashby
-  token: conduit
+  token: conduitintelligence
 - name: Etched
   sources:
   - Breakout List
   domain: etched.com
   in_companies: true
+- name: Exa
+  sources:
+  - Breakout List
+  domain: exa.ai
+  ats: ashby
+  token: exa
 - name: Fireworks AI
   sources:
   - Breakout List
@@ -1215,6 +750,12 @@ startups:
   domain: kalshi.com
   ats: ashby
   token: kalshi
+- name: Periodic Labs
+  sources:
+  - Breakout List
+  domain: periodic.com
+  ats: ashby
+  token: periodic-labs
 - name: Saronic
   sources:
   - Breakout List
@@ -1231,7 +772,7 @@ startups:
   sources:
   - Breakout List
   domain: amca.com
-  ats: greenhouse
+  ats: ashby
   token: amca
 - name: Arcana
   sources:
@@ -1242,7 +783,6 @@ startups:
 - name: Baseten
   sources:
   - Breakout List
-  - Next Play
   domain: baseten.co
   in_companies: true
 - name: Beacon Software
@@ -1250,13 +790,25 @@ startups:
   - Breakout List
   domain: beaconsoftware.com
   ats: ashby
-  token: beaconsoftware
+  token: beaconholdings
 - name: Brain Co.
   sources:
   - Breakout List
   domain: brain.co
   ats: ashby
   token: brainco
+- name: Braintrust
+  sources:
+  - Breakout List
+  domain: braintrust.dev
+  ats: ashby
+  token: Braintrust
+- name: Cambridge Aerospace
+  sources:
+  - Breakout List
+  domain: cambridgeaerospace.com
+  ats: ashby
+  token: cambridge-aerospace
 - name: Engram
   sources:
   - Breakout List
@@ -1278,14 +830,12 @@ startups:
 - name: Factory
   sources:
   - Breakout List
-  - Next Play
   domain: factory.com
   ats: ashby
   token: factory
 - name: Fluidstack
   sources:
   - Breakout List
-  - Next Play
   domain: fluidstack.io
   ats: ashby
   token: fluidstack
@@ -1293,7 +843,7 @@ startups:
   sources:
   - Breakout List
   domain: fractile.ai
-  ats: greenhouse
+  ats: ashby
   token: fractile
 - name: General Matter
   sources:
@@ -1311,7 +861,7 @@ startups:
   sources:
   - Breakout List
   domain: hone.com
-  ats: greenhouse
+  ats: ashby
   token: hone
 - name: Infisical
   sources:
@@ -1348,6 +898,12 @@ startups:
   domain: lovable.dev
   ats: ashby
   token: lovable
+- name: Lumaril
+  sources:
+  - Breakout List
+  domain: lumaril.com
+  ats: lever
+  token: lumaril-corporation
 - name: Mach Industries
   sources:
   - Breakout List
@@ -1377,12 +933,6 @@ startups:
   - Breakout List
   domain: modal.com
   in_companies: true
-- name: Neros
-  sources:
-  - Breakout List
-  domain: neros.tech
-  ats: greenhouse
-  token: nerostechnologies
 - name: OLIX
   sources:
   - Breakout List
@@ -1392,7 +942,6 @@ startups:
 - name: Owner
   sources:
   - Breakout List
-  - Next Play
   domain: owner.com
   ats: ashby
   token: owner
@@ -1405,7 +954,6 @@ startups:
 - name: Pangram Labs
   sources:
   - Breakout List
-  - Next Play
   domain: pangram.com
   ats: ashby
   token: pangramlabs
@@ -1423,14 +971,12 @@ startups:
 - name: Radiant
   sources:
   - Breakout List
-  - Next Play
   domain: radiantnuclear.com
   ats: ashby
   token: radiant
 - name: Ramp
   sources:
   - Breakout List
-  - Next Play
   domain: ramp.com
   in_companies: true
 - name: Revel
@@ -1458,12 +1004,18 @@ startups:
   domain: rox.com
   ats: ashby
   token: Rox-Data-Corp
+- name: Sail Research
+  sources:
+  - Breakout List
+  domain: sailresearch.com
+  ats: ashby
+  token: sail
 - name: Serval
   sources:
   - Breakout List
   domain: serval.com
   ats: ashby
-  token: serval
+  token: Serval
 - name: SF Compute
   sources:
   - Breakout List
@@ -1476,12 +1028,6 @@ startups:
   domain: simile.com
   ats: ashby
   token: simile
-- name: Socket
-  sources:
-  - Breakout List
-  domain: socket.dev
-  ats: ashby
-  token: socket
 - name: Specter
   sources:
   - Breakout List
@@ -1494,6 +1040,12 @@ startups:
   domain: stateaffairs.com
   ats: greenhouse
   token: stateaffairs
+- name: Tacit Labs
+  sources:
+  - Breakout List
+  domain: tacitlabs.co
+  ats: ashby
+  token: tacit-labs
 - name: Trajectory
   sources:
   - Breakout List
@@ -1559,6 +1111,686 @@ startups:
   domain: xdof.ai
   ats: ashby
   token: XDOF
+- name: Wispr Flow
+  sources:
+  - Ramp
+  ats: ashby
+  token: wispr-flow
+- name: Aqua Voice
+  sources:
+  - Ramp
+  ats: ashby
+  token: aqua-voice
+- name: Attention
+  sources:
+  - Ramp
+  ats: ashby
+  token: attention
+- name: Relevance Ai
+  sources:
+  - Ramp
+  ats: ashby
+  token: relevanceai
+- name: 1Mind
+  sources:
+  - Ramp
+  ats: ashby
+  token: 1mind
+- name: Fathom
+  sources:
+  - Ramp
+  ats: ashby
+  token: fathom
+- name: Granola
+  sources:
+  - Ramp
+  ats: ashby
+  token: granola
+- name: Sierra
+  sources:
+  - Ramp
+  in_companies: true
+- name: Gorgias
+  sources:
+  - Ramp
+  ats: ashby
+  token: gorgias
+- name: Polyai
+  sources:
+  - Ramp
+  in_companies: true
+- name: Intercom
+  sources:
+  - Ramp
+  in_companies: true
+- name: EliseAI
+  sources:
+  - a16z
+  - Next Play
+  domain: eliseai.com
+  ats: ashby
+  token: eliseai
+- name: Cursor
+  sources:
+  - a16z
+  domain: cursor.com
+  ats: ashby
+  token: cursor
+- name: Headway
+  sources:
+  - a16z
+  domain: headway.co
+  ats: ashby
+  token: headway
+- name: Northwood Space
+  sources:
+  - a16z
+  domain: northwoodspace.io
+  ats: ashby
+  token: northwoodspace
+- name: Temporal
+  sources:
+  - a16z
+  domain: temporal.io
+  ats: ashby
+  token: temporal
+- name: Thinking Machines Lab
+  sources:
+  - a16z
+  domain: thinkingmachines.ai
+  ats: ashby
+  token: ThinkingMachines
+- name: Benchling
+  sources:
+  - a16z
+  domain: benchling.com
+  in_companies: true
+- name: Abridge
+  sources:
+  - a16z
+  domain: abridge.com
+  in_companies: true
+- name: Volta
+  sources:
+  - a16z
+  domain: volta.com
+  ats: ashby
+  token: volta
+- name: Hippocratic AI
+  sources:
+  - a16z
+  domain: hippocraticai.com
+  ats: ashby
+  token: Hippocratic AI
+- name: Wonderschool
+  sources:
+  - a16z
+  domain: wonderschool.com
+  ats: greenhouse
+  token: wonderschool
+- name: Reducto
+  sources:
+  - a16z
+  domain: reducto.ai
+  ats: ashby
+  token: reducto
+- name: Heron Power
+  sources:
+  - a16z
+  domain: heronpower.com
+  ats: ashby
+  token: heron-power
+- name: Inferact
+  sources:
+  - a16z
+  domain: inferact.ai
+  ats: ashby
+  token: inferact
+- name: Mind Robotics
+  sources:
+  - a16z
+  domain: mindrobotics.com
+  ats: ashby
+  token: mindrobotics
+- name: Thatch Health
+  sources:
+  - a16z
+  domain: thatch.ai
+  ats: greenhouse
+  token: thatch
+- name: Luma AI
+  sources:
+  - a16z
+  domain: lumalabs.ai
+  ats: ashby
+  token: lumaai
+- name: Air Space Intelligence
+  sources:
+  - a16z
+  domain: airspace-intelligence.com
+  ats: ashby
+  token: airspace-intelligence.com
+- name: Komodo Health
+  sources:
+  - a16z
+  domain: komodohealth.com
+  ats: greenhouse
+  token: komodohealth
+- name: Cape
+  sources:
+  - a16z
+  domain: cape.co
+  ats: ashby
+  token: cape
+- name: Neo
+  sources:
+  - a16z
+  domain: neo.ai
+  ats: greenhouse
+  token: neosecurityinc
+- name: Gamma.app
+  sources:
+  - a16z
+  domain: gamma.app
+  ats: ashby
+  token: gamma
+- name: Formation Bio
+  sources:
+  - a16z
+  domain: formation.bio
+  ats: greenhouse
+  token: formationbio
+- name: Freenome
+  sources:
+  - a16z
+  domain: freenome.com
+  ats: greenhouse
+  token: freenome
+- name: Anchorage
+  sources:
+  - a16z
+  domain: anchorage.com
+  ats: lever
+  token: anchorage
+  in_companies: true
+- name: Kaizen Labs
+  sources:
+  - a16z
+  domain: kaizenlabs.co
+  ats: ashby
+  token: kaizenlabs
+- name: Waymark
+  sources:
+  - a16z
+  domain: waymarkcare.com
+  ats: greenhouse
+  token: waymark
+- name: Ambience Healthcare
+  sources:
+  - a16z
+  domain: ambiencehealthcare.com
+  ats: ashby
+  token: ambiencehealthcare
+- name: Protege
+  sources:
+  - a16z
+  domain: withprotege.ai
+  ats: ashby
+  token: protege
+- name: Arena
+  sources:
+  - a16z
+  domain: arena.ai
+  ats: ashby
+  token: arena
+- name: Rune Technologies
+  sources:
+  - a16z
+  domain: runetech.co
+  ats: ashby
+  token: runetech
+- name: Telepatia AI
+  sources:
+  - a16z
+  domain: telepatia.ai
+  ats: ashby
+  token: telepatia
+- name: Ultima Genomics
+  sources:
+  - a16z
+  domain: ultimagenomics.com
+  ats: greenhouse
+  token: ultimagenomics
+- name: Counsel Health
+  sources:
+  - a16z
+  domain: counselhealth.com
+  ats: ashby
+  token: counsel
+- name: Gimlet Labs
+  sources:
+  - a16z
+  domain: gimletlabs.ai
+  ats: ashby
+  token: gimlet
+- name: Hilbert
+  sources:
+  - a16z
+  domain: hilberts.ai
+  ats: ashby
+  token: hilberts
+- name: Insitro
+  sources:
+  - a16z
+  domain: insitro.com
+  in_companies: true
+- name: Mintlify
+  sources:
+  - a16z
+  domain: mintlify.com
+  ats: ashby
+  token: Mintlify
+- name: Mirage
+  sources:
+  - a16z
+  domain: mirage.app
+  ats: ashby
+  token: mirage
+- name: Mirendil
+  sources:
+  - a16z
+  domain: mirendil.com
+  ats: ashby
+  token: mirendil
+- name: AKASA
+  sources:
+  - a16z
+  domain: akasa.com
+  ats: ashby
+  token: AKASA
+- name: Bayesian Health
+  sources:
+  - a16z
+  domain: bayesianhealth.com
+  ats: ashby
+  token: bayesianhealth
+- name: Cedar
+  sources:
+  - a16z
+  domain: cedar.com
+  ats: ashby
+  token: cedar
+- name: Ease Health
+  sources:
+  - a16z
+  domain: easehealth.com
+  ats: ashby
+  token: ease-health
+- name: Krea
+  sources:
+  - a16z
+  domain: krea.ai
+  ats: ashby
+  token: krea
+- name: Prosper AI
+  sources:
+  - a16z
+  domain: getprosper.ai
+  ats: ashby
+  token: prosper-ai
+- name: Descript
+  sources:
+  - a16z
+  domain: descript.com
+  ats: greenhouse
+  token: descript
+- name: Inceptive
+  sources:
+  - a16z
+  domain: inceptive.life
+  ats: greenhouse
+  token: inceptive
+- name: World Labs
+  sources:
+  - a16z
+  domain: worldlabs.ai
+  ats: ashby
+  token: worldlabs
+- name: Adaptive Security
+  sources:
+  - a16z
+  domain: adaptivesecurity.com
+  ats: ashby
+  token: adaptivesecurity
+- name: Resend
+  sources:
+  - a16z
+  domain: resend.com
+  ats: ashby
+  token: resend
+- name: ZeroMark
+  sources:
+  - a16z
+  domain: zeromark.com
+  ats: ashby
+  token: Zeromark
+- name: Chariot Defense
+  sources:
+  - a16z
+  domain: chariotdefense.com
+  ats: greenhouse
+  token: chariotdefense
+- name: Method Security
+  sources:
+  - a16z
+  domain: method.security
+  ats: ashby
+  token: method.security
+- name: OpenEvidence
+  sources:
+  - a16z
+  - Breakout List
+  domain: openevidence.com
+  ats: ashby
+  token: openevidence
+- name: The Horowitz Andreessen Academy (HAA)
+  sources:
+  - a16z
+  domain: theacademysf.com
+  ats: ashby
+  token: theacademysf
+- name: Truemed
+  sources:
+  - a16z
+  domain: truemed.com
+  ats: ashby
+  token: truemed
+- name: Unlimited Industries
+  sources:
+  - a16z
+  domain: unlimitedindustries.com
+  ats: ashby
+  token: unlimitedindustries
+- name: Hedra
+  sources:
+  - a16z
+  domain: hedra.com
+  ats: ashby
+  token: hedra
+- name: Inductive Bio
+  sources:
+  - a16z
+  domain: inductive.bio
+  ats: ashby
+  token: inductive-bio
+- name: Mirelo AI
+  sources:
+  - a16z
+  domain: mirelo.ai
+  ats: ashby
+  token: mirelo
+- name: Compound
+  sources:
+  - a16z
+  domain: compound.finance
+  ats: ashby
+  token: compound
+- name: Infinitus
+  sources:
+  - a16z
+  domain: infinitus.ai
+  ats: ashby
+  token: infinitus
+- name: Midstream Health
+  sources:
+  - a16z
+  domain: midstream.health
+  ats: ashby
+  token: midstream
+- name: Odyssey
+  sources:
+  - a16z
+  domain: withodyssey.com
+  ats: ashby
+  token: odyssey
+- name: OfferUp
+  sources:
+  - a16z
+  domain: offerup.com
+  ats: greenhouse
+  token: offerup
+- name: Vals AI
+  sources:
+  - a16z
+  domain: vals.ai
+  ats: ashby
+  token: vals-ai
+- name: ekarobotics
+  sources:
+  - a16z
+  domain: ekarobotics.com
+  ats: ashby
+  token: ekarobotics
+- name: Alleviate Health
+  sources:
+  - a16z
+  domain: alleviatehealth.care
+  ats: ashby
+  token: alleviatehealth
+- name: Keycard
+  sources:
+  - a16z
+  domain: keycard.ai
+  ats: ashby
+  token: keycard-labs
+- name: Pryzm
+  sources:
+  - a16z
+  domain: pryzm.io
+  ats: ashby
+  token: pryzm
+- name: Relace
+  sources:
+  - a16z
+  domain: relace.ai
+  ats: ashby
+  token: relace
+- name: Sky Mavis
+  sources:
+  - a16z
+  domain: skymavis.com
+  ats: ashby
+  token: skymavis
+- name: Zuma
+  sources:
+  - a16z
+  domain: getzuma.com
+  ats: lever
+  token: getzuma
+- name: Asimov
+  sources:
+  - a16z
+  domain: asimov.com
+  ats: ashby
+  token: asimov
+- name: Belong
+  sources:
+  - a16z
+  domain: belonghome.com
+  ats: workable
+  token: belong-6
+- name: CX2
+  sources:
+  - a16z
+  domain: cx2.com
+  ats: lever
+  token: cx2
+- name: Quora
+  sources:
+  - a16z
+  domain: quora.com
+  in_companies: true
+- name: Uniswap
+  sources:
+  - a16z
+  domain: uniswap.org
+  ats: ashby
+  token: uniswap
+- name: End Game
+  sources:
+  - a16z
+  domain: end.gg
+  ats: ashby
+  token: endgame
+- name: Improbable
+  sources:
+  - a16z
+  domain: improbable.io
+  in_companies: true
+- name: Magic Leap
+  sources:
+  - a16z
+  domain: magicleap.com
+  ats: greenhouse
+  token: magicleap
+- name: Octant Bio
+  sources:
+  - a16z
+  domain: octant.bio
+  ats: greenhouse
+  token: octantbio
+- name: Backbone Systems
+  sources:
+  - a16z
+  domain: backbonesystems.ai
+  ats: ashby
+  token: backbone
+- name: Dyno Therapeutics
+  sources:
+  - a16z
+  domain: dynotx.com
+  ats: greenhouse
+  token: dynotherapeutics
+- name: Leona Health
+  sources:
+  - a16z
+  domain: leona.health
+  ats: ashby
+  token: leona
+- name: Maven
+  sources:
+  - a16z
+  domain: maven.com
+  ats: ashby
+  token: maven
+- name: Promise
+  sources:
+  - a16z
+  domain: promisestudios.com
+  ats: ashby
+  token: promise-studios
+- name: Runta
+  sources:
+  - a16z
+  domain: runta.com
+  ats: ashby
+  token: runta
+- name: Slingshot AI
+  sources:
+  - a16z
+  domain: slingshot.xyz
+  ats: ashby
+  token: SlingshotAI
+- name: UpSmith
+  sources:
+  - a16z
+  domain: upsmith.com
+  ats: workable
+  token: upsmith-1
+- name: Wingspan
+  sources:
+  - a16z
+  domain: wingspan.app
+  ats: greenhouse
+  token: wingspan
+- name: Ferry Health
+  sources:
+  - a16z
+  domain: ferry.health
+  ats: ashby
+  token: ferryhealth
+- name: OpenSea
+  sources:
+  - a16z
+  domain: opensea.io
+  ats: ashby
+  token: OpenSea
+- name: Universal
+  sources:
+  - a16z
+  domain: universal.xyz
+  ats: greenhouse
+  token: universal
+- name: Azra Games
+  sources:
+  - a16z
+  domain: azragames.com
+  ats: greenhouse
+  token: azragames
+- name: Backflip AI
+  sources:
+  - a16z
+  domain: backflip.ai
+  ats: ashby
+  token: backflip.ai
+- name: Carry1st
+  sources:
+  - a16z
+  domain: carry1st.com
+  ats: workable
+  token: carry1st
+- name: Formation
+  sources:
+  - a16z
+  domain: formation.dev
+  ats: ashby
+  token: formation
+- name: Pahdo Labs
+  sources:
+  - a16z
+  domain: pahdolabs.com
+  ats: ashby
+  token: pahdo
+- name: Rezo Therapeutics
+  sources:
+  - a16z
+  domain: rezotx.com
+  ats: lever
+  token: rezotx
+- name: Rutter
+  sources:
+  - a16z
+  domain: rutterapi.com
+  ats: ashby
+  token: rutter
+- name: Uplift
+  sources:
+  - a16z
+  domain: uplift.us
+  ats: greenhouse
+  token: uplift
+- name: Vitally
+  sources:
+  - a16z
+  domain: vitally.io
+  ats: ashby
+  token: vitally
+- name: Neros
+  sources:
+  - Breakout List
+  domain: neros.tech
+  ats: greenhouse
+  token: nerostechnologies
 - name: Namespace
   sources:
   - Next Play
@@ -1677,11 +1909,6 @@ startups:
   sources:
   - Next Play
   domain: openai.com
-  in_companies: true
-- name: Sierra
-  sources:
-  - Next Play
-  domain: sierra.ai
   in_companies: true
 - name: 1Password
   sources:
@@ -1917,191 +2144,103 @@ startups:
   domain: metaview.ai
   ats: ashby
   token: metaview
-- name: Attention
-  sources:
-  - Ramp
-  ats: ashby
-  token: attention
-- name: 1Mind
-  sources:
-  - Ramp
-  ats: ashby
-  token: 1mind
-- name: Granola
-  sources:
-  - Ramp
-  ats: ashby
-  token: granola
-- name: Intercom
-  sources:
-  - Ramp
-  in_companies: true
-- name: Gorgias
-  sources:
-  - Ramp
-  ats: ashby
-  token: gorgias
-- name: Polyai
-  sources:
-  - Ramp
-  in_companies: true
 no_board_found:
-- name: Nexthop
-  sources:
-  - a16z
-  domain: nexthop.ai
-- name: Netris
-  sources:
-  - a16z
-  domain: netris.io
-- name: Unconventional AI
-  sources:
-  - a16z
-  domain: unconv.ai
-- name: Boltz
-  sources:
-  - a16z
-  domain: boltz.bio
 - name: Cyngn
   sources:
   - a16z
   domain: cyngn.com
-- name: BigHat Biosciences
-  sources:
-  - a16z
-  domain: bighatbio.com
-- name: Pindrop
-  sources:
-  - a16z
-  domain: pindrop.com
-- name: Point
-  sources:
-  - a16z
-  domain: point.com
 - name: Stoik
   sources:
   - a16z
   domain: stoik.io
-- name: Comma.ai
-  sources:
-  - a16z
-  domain: comma.ai
 - name: Eclypsium
   sources:
   - a16z
   domain: eclypsium.com
-- name: Protocol Labs
+- name: Comma.ai
   sources:
   - a16z
-  domain: protocol.ai
-- name: Supersonik
+  domain: comma.ai
+- name: Point
   sources:
   - a16z
-  domain: supersonik.ai
-- name: Fenris Games
+  domain: point.com
+- name: Toka
   sources:
   - a16z
-  domain: eveonline.com
-- name: NG.CASH
+  domain: tokagroup.com
+- name: Fudo
   sources:
   - a16z
-  domain: ng.cash
-- name: Peepal.co
-  sources:
-  - a16z
-  domain: coinswitch.co
-- name: Treeline
-  sources:
-  - a16z
-  domain: treeline.ai
-- name: Aleph Surgical
-  sources:
-  - a16z
-  domain: alephsurgical.com
-- name: Dapper Labs
-  sources:
-  - a16z
-  domain: dapperlabs.com
-- name: Incredible Health
-  sources:
-  - a16z
-  domain: incrediblehealth.com
-- name: Shizuku AI
-  sources:
-  - a16z
-  domain: shizuku.ai
-- name: FlyHomes
-  sources:
-  - a16z
-  domain: flyhomes.com
-- name: Gitbutler
-  sources:
-  - a16z
-  domain: gitbutler.com
-- name: TopKey
-  sources:
-  - a16z
-  domain: topkey.io
-- name: Biodock
-  sources:
-  - a16z
-  domain: biodock.ai
-- name: Highstock
-  sources:
-  - a16z
-  domain: highstock.com
-- name: Salt AI
-  sources:
-  - a16z
-  domain: getsalt.ai
-- name: Segura
-  sources:
-  - a16z
-  domain: sejasegura.ai
-- name: Valar Labs
-  sources:
-  - a16z
-  domain: valarlabs.com
-- name: Ventrilo
-  sources:
-  - a16z
-  domain: ventrilo.ai
-- name: Diode
-  sources:
-  - a16z
-  domain: diode.computer
+  domain: fu.do
 - name: Inventa
   sources:
   - a16z
   domain: inventa.shop
-- name: Larridin
+- name: Treeline
   sources:
   - a16z
-  domain: larridin.com
-- name: Moov
+  domain: treeline.ai
+- name: Supersonik
   sources:
   - a16z
-  domain: moov.io
-- name: Roboto Games
+  domain: supersonik.ai
+- name: FlyHomes
   sources:
   - a16z
-  domain: robotogames.com
-- name: Snapser
+  domain: flyhomes.com
+- name: NG.CASH
   sources:
   - a16z
-  domain: snapser.com
+  domain: ng.cash
+- name: TopKey
+  sources:
+  - a16z
+  domain: topkey.io
+- name: Upstash
+  sources:
+  - a16z
+  domain: upstash.com
+- name: Crossbeam
+  sources:
+  - a16z
+  domain: crossbeam.com
+- name: Fly.io
+  sources:
+  - a16z
+  domain: fly.io
+- name: Ventrilo
+  sources:
+  - a16z
+  domain: ventrilo.ai
+- name: CYGNVS
+  sources:
+  - a16z
+  domain: cygnvs.com
+- name: Datanomik
+  sources:
+  - a16z
+  domain: datanomik.com
+- name: Replay
+  sources:
+  - a16z
+  domain: replay.io
 - name: Tapi
   sources:
   - a16z
   domain: tapi.la
+- name: Vaas
+  sources:
+  - a16z
+  domain: getvaas.com
 - name: Arcjet
   sources:
   - a16z
   domain: arcjet.com
-- name: Camu
+- name: Brightside
   sources:
   - a16z
-  domain: camu.ai
+  domain: gobrightside.com
 - name: Cuenca
   sources:
   - a16z
@@ -2110,22 +2249,14 @@ no_board_found:
   sources:
   - a16z
   domain: macro.com
-- name: Mana Bio
-  sources:
-  - a16z
-  domain: mana.bio
 - name: Payall
   sources:
   - a16z
   domain: payall.com
-- name: Phota Labs
+- name: Segura
   sources:
   - a16z
-  domain: photalabs.com
-- name: Reface
-  sources:
-  - a16z
-  domain: reface.ai
+  domain: sejasegura.ai
 - name: XBuild
   sources:
   - a16z
@@ -2158,10 +2289,6 @@ no_board_found:
   sources:
   - Breakout List
   domain: boomsupersonic.com
-- name: Cambridge Aerospace
-  sources:
-  - Breakout List
-  domain: cambridgeaerospace.com
 - name: Convergent
   sources:
   - Breakout List
@@ -2174,10 +2301,6 @@ no_board_found:
   sources:
   - Breakout List
   domain: instinct.com
-- name: Lumaril
-  sources:
-  - Breakout List
-  domain: lumaril.com
 - name: Luzern Risk
   sources:
   - Breakout List
@@ -2190,102 +2313,20 @@ no_board_found:
   sources:
   - Breakout List
   domain: re.xyz
-- name: Sail Research
-  sources:
-  - Breakout List
-  domain: sailresearch.com
 - name: Stoke Space
   sources:
   - Breakout List
   domain: stokespace.com
-- name: Tacit Labs
-  sources:
-  - Breakout List
-  domain: tacitlabs.co
-- name: Nex
-  sources:
-  - Next Play
-  domain: nex.inc
-- name: dysruptiveHR
-  sources:
-  - Next Play
-  domain: dysruptivehr.com
-- name: American Eagle Outfitters
-  sources:
-  - Next Play
-  domain: aeo-inc.com
-- name: Reco
-  sources:
-  - Next Play
-  domain: reco.ai
-- name: Spott
-  sources:
-  - Next Play
-  domain: spott.io
-- name: Hubble
-  sources:
-  - Next Play
-  domain: hubble.com
-- name: Hud
-  sources:
-  - Next Play
-  domain: hudsonrivertrading.com
-- name: Volantis
-  sources:
-  - Next Play
-  domain: volantissemi.ai
-- name: Veridion
-  sources:
-  - Next Play
-  domain: veridion.com
-- name: Vantora
-  sources:
-  - Next Play
-  domain: vantora.us
-- name: Arlequin AI
-  sources:
-  - Next Play
-  domain: arlq.ai
-- name: Noxtua
-  sources:
-  - Next Play
-  domain: noxtua.com
-- name: EMA
-  sources:
-  - Next Play
-  domain: ema.ai
-- name: Mind
-  sources:
-  - Next Play
-  domain: mind.io
-- name: Buildots
-  sources:
-  - Next Play
-  domain: buildots.com
-- name: Positron AI
-  sources:
-  - Next Play
-  domain: positron.ai
-- name: Verda
-  sources:
-  - Next Play
-  domain: verda.com
-- name: Rattle
+- name: Superwhisper
   sources:
   - Ramp
-- name: Relevance Ai
+- name: Rattle
   sources:
   - Ramp
 - name: Momentum
   sources:
   - Ramp
 - name: Firefliesai
-  sources:
-  - Ramp
-- name: Fathom
-  sources:
-  - Ramp
-- name: Zendesk
   sources:
   - Ramp
 - name: Freshworks
@@ -2295,5 +2336,11 @@ no_board_found:
   sources:
   - Ramp
 - name: Tidio
+  sources:
+  - Ramp
+- name: Zendesk
+  sources:
+  - Ramp
+- name: Balto
   sources:
   - Ramp

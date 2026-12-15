@@ -401,6 +401,13 @@ def discover(http, log=print, lists=None, workers=8):
             found.append(entry)
         else:
             missing.append(entry)
+    # A list can come back empty one week (a site change or a blocked page).
+    # Keep the boards found in earlier weeks, so a bad week loses nothing.
+    seen = {norm(e["name"]) for e in found}
+    for old in load_startups().get("startups") or []:
+        if norm(old["name"]) not in seen and (old.get("ats") or old.get("in_companies")):
+            found.append(old)
+            seen.add(norm(old["name"]))
     STARTUPS_FILE.write_text(
         "# Startups found by `python hunt.py startups` from the a16z jobs board,\n"
         "# the Breakout List, Next Play and the Ramp vendor directory.\n"
