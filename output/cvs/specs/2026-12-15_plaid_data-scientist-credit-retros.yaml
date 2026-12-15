@@ -1,0 +1,50 @@
+job_id: 13756
+company: Plaid
+title: Data Scientist, Credit (Retros)
+headline: risk
+summary: Data scientist with a B.Sc. in Statistics who builds credit risk models judged on calibration. Built a credit
+  decisioning system with calibrated default probabilities, cost-optimal cutoffs, reason codes and a fairness audit, and
+  a forecasting pipeline with dbt-core transformations, drift monitoring and backtesting.
+skills:
+- group: stats
+  lead:
+  - Logistic Regression
+  - WOE Scorecards
+  - Statistical Inference
+  - Time-Series Backtesting
+- group: domain
+  lead:
+  - Credit Risk Decisioning
+  - Transaction Fraud Detection
+- group: eng
+  lead:
+  - Python
+  - SQL
+  - dbt-core
+  - DuckDB
+  - Evidently
+- ml
+- ai
+projects:
+- id: credit
+  bullets:
+  - system
+  - calib
+  - fairness
+- id: forecast
+  bullets:
+  - system
+  - validation
+- id: fraud
+  bullets:
+  - bench
+  - imbalance
+- id: reckon
+  bullets:
+  - system
+experience:
+  sqi:
+  - teach
+  - tools
+  niser:
+  - audit

@@ -1,0 +1,55 @@
+job_id: 13757
+company: Plaid
+title: Machine Learning Engineer, Income Insights
+headline: ml
+summary: Machine learning engineer with a B.Sc. in Statistics who builds credit and fraud models across the full
+  lifecycle. Built a credit decisioning system with calibrated probabilities and reason codes, served a fraud model in
+  real time through ONNX Runtime, and ran a forecasting pipeline with drift monitoring and retraining.
+skills:
+- group: ml
+  lead:
+  - PyTorch
+  - LightGBM
+  - XGBoost
+  - Model Calibration (Isotonic Regression, Temperature Scaling)
+  - SHAP
+- group: eng
+  lead:
+  - Python
+  - SQL
+  - FastAPI
+  - Docker
+  - MLflow
+  - Evidently
+- group: domain
+  lead:
+  - Credit Risk Decisioning
+  - Transaction Fraud Detection
+- group: ai
+  lead:
+  - ONNX Runtime
+- stats
+projects:
+- id: credit
+  bullets:
+  - system
+  - calib
+  - fairness
+- id: fraud
+  bullets:
+  - deploy
+  - bench
+- id: forecast
+  bullets:
+  - system
+  - validation
+- id: churn
+  bullets:
+  - model
+  - deploy
+experience:
+  sqi:
+  - teach
+  - tools
+  niser:
+  - audit

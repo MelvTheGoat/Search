@@ -1,0 +1,54 @@
+job_id: 10772
+company: OpenAI
+title: Data Scientist, Integrity
+headline: ds
+summary: Data scientist with a B.Sc. in Statistics who measures whether interventions work. Ran an uplift study on a
+  randomised trial with a placebo test, evaluated fraud and risk detectors by what they miss and flag wrongly, and scored
+  an LLM system's retrieval and generation separately.
+skills:
+- group: stats
+  lead:
+  - Experiment Design
+  - Causal Inference (S/T/X-Learners, Causal Forests)
+  - Power Analysis
+  - CUPED
+  - Uplift Modeling
+- group: domain
+  lead:
+  - Transaction Fraud Detection
+  - Web3 Fraud Risk Scoring
+- group: eng
+  lead:
+  - Python
+  - SQL
+- group: ai
+  lead:
+  - LLM Evaluation and Guardrails
+  - Retrieval-Augmented Generation (RAG)
+- ml
+projects:
+- id: uplift
+  bullets:
+  - study
+  - findings
+  - eval
+  - experiment
+- id: fraud
+  bullets:
+  - bench
+- id: web3
+  bullets:
+  - eval
+  - scorer
+- id: rag
+  bullets:
+  - eval
+- id: credit
+  bullets:
+  - fairness
+experience:
+  sqi:
+  - teach
+  - tools
+  niser:
+  - audit
