@@ -1,0 +1,47 @@
+job_id: 13457
+company: Qube Research & Technologies
+title: Production Support Engineer (Risk and P&L)
+headline: backend
+summary: Engineer with a B.Sc. in Statistics who builds reconciliation and data integrity systems. Built a payment
+  reconciliation system that resolves settlement breaks with matching rules, tolerance thresholds and a review screen,
+  and a double-entry ledger API with database-enforced correctness and full test coverage.
+skills:
+- group: domain
+  lead:
+  - Payment Reconciliation
+  - Double-Entry Ledgers and Idempotency
+- group: eng
+  lead:
+  - Python
+  - SQL
+  - PostgreSQL
+  - DuckDB
+  - FastAPI
+  - Docker
+  - Pytest
+- group: data
+  lead:
+  - Anomaly Detection
+- ml
+- stats
+projects:
+- id: reckon
+  bullets:
+  - system
+  - pipeline
+  - review
+  - ops
+- id: ledger
+  bullets:
+  - system
+  - idem
+  - tests
+- id: forecast
+  bullets:
+  - system
+experience:
+  niser:
+  - audit
+  sqi:
+  - teach
+  - tools

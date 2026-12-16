@@ -1,0 +1,50 @@
+job_id: 13679
+company: Brex
+title: Fraud Strategy Associate (Vancouver)
+headline: analyst
+summary: Fraud and risk analyst with a B.Sc. in Statistics who works in SQL and Python. Built fraud detection measured
+  by precision at fixed review capacity and broken down by attack type, an explainable rule-based risk scorer, and a
+  review screen for exception handling with confidence scores and audit trails.
+skills:
+- group: domain
+  lead:
+  - Transaction Fraud Detection
+  - Payment Reconciliation
+  - Credit Risk Decisioning
+- group: data
+  lead:
+  - SQL
+  - Anomaly Detection
+- group: eng
+  lead:
+  - Python
+  - DuckDB
+  - React
+- group: ai
+  lead:
+  - Retrieval-Augmented Generation (RAG)
+  - LLM Evaluation and Guardrails
+- ml
+- stats
+projects:
+- id: fraud
+  bullets:
+  - bench
+  - imbalance
+- id: web3
+  bullets:
+  - scorer
+  - detect
+- id: reckon
+  bullets:
+  - system
+  - review
+- id: rag
+  bullets:
+  - system
+experience:
+  niser:
+  - audit
+  sqi:
+  - teach
+  - tools

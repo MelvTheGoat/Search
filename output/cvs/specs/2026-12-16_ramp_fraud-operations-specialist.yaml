@@ -1,0 +1,47 @@
+job_id: 13768
+company: Ramp
+title: Fraud Operations Specialist
+headline: analyst
+summary: Fraud and risk analyst with a B.Sc. in Statistics who works in SQL and Python. Built transaction fraud
+  detection that explains each flag, a reconciliation system with a review screen for exceptions, and found
+  irregularities in financial records by hand as an internal auditor.
+skills:
+- group: domain
+  lead:
+  - Transaction Fraud Detection
+  - Payment Reconciliation
+- group: data
+  lead:
+  - SQL
+  - Anomaly Detection
+  - Pandas
+- group: eng
+  lead:
+  - Python
+  - React
+- group: ai
+  lead:
+  - Retrieval-Augmented Generation (RAG)
+- ml
+- stats
+projects:
+- id: fraud
+  bullets:
+  - bench
+  - deploy
+- id: reckon
+  bullets:
+  - system
+  - review
+- id: web3
+  bullets:
+  - detect
+- id: rag
+  bullets:
+  - safety
+experience:
+  niser:
+  - audit
+  sqi:
+  - teach
+  - tools

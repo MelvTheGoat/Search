@@ -1,0 +1,48 @@
+job_id: 2931
+company: Jump Trading
+title: Quantitative Developer, Trading Team
+headline: mlops
+summary: ML engineer with a B.Sc. in Statistics who builds reliable pipelines and fast model serving. Built an
+  orchestrated forecasting pipeline with backtesting, drift monitoring and leakage tests that fail the build, and served
+  a deep learning model through ONNX Runtime well inside its latency budget.
+skills:
+- group: eng
+  lead:
+  - Python
+  - Prefect
+  - Docker
+  - CI/CD (GitHub Actions)
+  - MLflow
+  - Git
+- group: ml
+  lead:
+  - PyTorch
+  - LightGBM
+  - Deep Learning
+- group: ai
+  lead:
+  - ONNX Runtime
+- stats
+- domain
+projects:
+- id: forecast
+  bullets:
+  - system
+  - validation
+  - cost
+- id: fraud
+  bullets:
+  - deploy
+  - models
+- id: churn
+  bullets:
+  - deploy
+- id: ledger
+  bullets:
+  - load
+experience:
+  sqi:
+  - teach
+  - tools
+  niser:
+  - audit
