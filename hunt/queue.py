@@ -24,7 +24,10 @@ def unique_roles(jobs):
 
 def pick(conn, top):
     from .reach import within_reach
-    jobs = rows(conn, "status = 'new' AND location_label != 'restricted' AND (letter_file IS NULL OR letter_file = '')")
+    # Only posts seen by one of the last few runs: an older one has most
+    # likely closed (its board no longer lists it).
+    jobs = rows(conn, "status = 'new' AND location_label != 'restricted' AND (letter_file IS NULL OR letter_file = '')"
+                      " AND last_seen >= (SELECT date(MAX(last_seen), '-3 day') FROM jobs)")
     jobs = [j for j in jobs if within_reach(j)]
     jobs.sort(key=lambda j: (-round(j["fit_score"] or 0), label_rank(j["location_label"]), -(j["fit_score"] or 0)))
     return unique_roles(jobs)[:top]

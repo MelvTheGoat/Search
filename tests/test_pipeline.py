@@ -76,3 +76,14 @@ def test_full_process_queue_and_export(tmp_path, monkeypatch):
     out, n_open, n_restricted = export(conn, xlsx=tmp_path / "t.xlsx", csv_path=tmp_path / "t.csv", log=lambda *_: None)
     # Restricted and senior jobs are left out of the tracker.
     assert (n_open, n_restricted) == (3, 0)
+
+
+def test_queue_skips_posts_no_run_has_seen_lately(tmp_path):
+    from hunt import queue as queue_mod
+    conn = db.connect(tmp_path / "jobs.db")
+    for k, seen in (("live", "2026-12-17"), ("gone", "2026-12-01"), ("restored", None)):
+        db.upsert(conn, {"key": k, "url_key": k, "apply_url": f"https://x/{k}", "company": k, "title": "ML Engineer",
+                         "location_label": "remote_open", "fit_score": 60.0}, today=seen or "2026-12-17")
+    conn.execute("UPDATE jobs SET last_seen = NULL WHERE key = 'restored'")
+    conn.commit()
+    assert [j["key"] for j in queue_mod.pick(conn, 10)] == ["live"]
