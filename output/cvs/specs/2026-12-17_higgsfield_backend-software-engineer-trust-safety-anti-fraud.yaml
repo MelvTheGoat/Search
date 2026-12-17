@@ -1,0 +1,49 @@
+job_id: 15344
+company: Higgsfield
+title: Backend Software Engineer, Trust & Safety (Anti-Fraud)
+headline: backend
+summary: Backend engineer with a B.Sc. in Statistics who builds risk systems that stay correct under retries and
+  concurrency. Built a double-entry ledger API with idempotency keys, a transactional outbox and concurrency tests, an
+  explainable risk scorer with resilient data sources, and a real-time fraud scoring service with audit logs.
+skills:
+- group: eng
+  lead:
+  - Python
+  - FastAPI
+  - PostgreSQL
+  - Redis
+  - Docker
+  - Pytest
+- group: domain
+  lead:
+  - Double-Entry Ledgers and Idempotency
+  - Transaction Fraud Detection
+  - Web3 Fraud Risk Scoring
+- group: ai
+  lead:
+  - Model Context Protocol (MCP)
+- ml
+- stats
+projects:
+- id: ledger
+  bullets:
+  - system
+  - idem
+  - locking
+  - tests
+- id: web3
+  bullets:
+  - scorer
+  - http
+- id: fraud
+  bullets:
+  - deploy
+- id: reckon
+  bullets:
+  - review
+experience:
+  sqi:
+  - teach
+  - tools
+  niser:
+  - audit

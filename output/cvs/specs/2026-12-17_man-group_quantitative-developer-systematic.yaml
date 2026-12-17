@@ -1,0 +1,50 @@
+job_id: 3318
+company: Man Group
+title: Quantitative Developer, Systematic
+headline: quant
+summary: Python developer with a B.Sc. in Statistics who builds research pipelines and backtests. Built an orchestrated
+  forecasting platform with rolling-origin backtesting and leakage tests that fail the build, a match predictor built in
+  one strictly chronological pass, and a tested ledger API on PostgreSQL.
+skills:
+- group: eng
+  lead:
+  - Python
+  - SQL
+  - PostgreSQL
+  - Prefect
+  - Docker
+  - Git
+  - CI/CD (GitHub Actions)
+- group: data
+  lead:
+  - Pandas
+  - NumPy
+- group: ml
+  lead:
+  - Scikit-learn
+  - LightGBM
+- group: stats
+  lead:
+  - Time-Series Backtesting
+  - Statistical Inference
+- domain
+projects:
+- id: forecast
+  bullets:
+  - system
+  - validation
+  - cost
+- id: epl
+  bullets:
+  - model
+  - backtest
+- id: ledger
+  bullets:
+  - system
+  - tests
+experience:
+  sqi:
+  - teach
+  - tools
+  niser:
+  - audit

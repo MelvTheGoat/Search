@@ -1,0 +1,47 @@
+job_id: 13766
+company: Ramp
+title: Research Engineer, Benchmarks & Evaluation
+headline: llm
+summary: AI engineer with a B.Sc. in Statistics who builds evaluations and checks the graders. Built a labelled golden set
+  that scores retrieval and generation separately, traced a weak result to the judge rather than the system, ran a record
+  and replay evaluation harness, and used bootstrap intervals and power analysis.
+skills:
+- group: ai
+  lead:
+  - LLM Evaluation and Guardrails
+  - Retrieval-Augmented Generation (RAG)
+  - Hybrid Search (BM25, Dense Embeddings, RRF)
+  - Model Context Protocol (MCP)
+- group: stats
+  lead:
+  - Experiment Design
+  - Power Analysis
+  - Statistical Inference
+- group: eng
+  lead:
+  - Python
+  - SQL
+  - Pytest
+- ml
+- domain
+projects:
+- id: rag
+  bullets:
+  - eval
+  - system
+  - safety
+- id: web3
+  bullets:
+  - eval
+  - system
+- id: uplift
+  bullets:
+  - eval
+  - findings
+  - experiment
+experience:
+  sqi:
+  - teach
+  - tools
+  niser:
+  - audit

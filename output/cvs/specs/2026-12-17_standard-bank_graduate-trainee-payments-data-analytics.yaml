@@ -1,0 +1,42 @@
+job_id: 14961
+company: Standard Bank
+title: Graduate Trainee, Payments Data Analytics
+headline: data_ml
+summary: Statistics graduate who analyses payment data and builds reconciliation tools. Built and deployed a payment
+  reconciliation system that finds duplicate settlements and payout discrepancies with a review screen for exceptions,
+  and a card fraud detection system, and checked financial records by hand as an internal auditor.
+skills:
+- group: domain
+  lead:
+  - Payment Reconciliation
+  - Transaction Fraud Detection
+- group: data
+  lead:
+  - SQL
+  - Pandas
+  - Anomaly Detection
+- group: eng
+  lead:
+  - Python
+  - DuckDB
+  - FastAPI
+- stats
+- ml
+projects:
+- id: reckon
+  bullets:
+  - system
+  - pipeline
+  - review
+- id: fraud
+  bullets:
+  - bench
+- id: forecast
+  bullets:
+  - system
+experience:
+  niser:
+  - audit
+  sqi:
+  - teach
+  - tools

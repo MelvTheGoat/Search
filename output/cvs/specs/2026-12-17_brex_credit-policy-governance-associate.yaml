@@ -1,0 +1,45 @@
+job_id: 13665
+company: Brex
+title: Credit Policy & Governance Associate
+headline: risk
+summary: Credit risk analyst with a B.Sc. in Statistics who designs how to measure whether a decision policy works. Built
+  a credit decisioning system with calibrated probabilities, cost-optimal cutoffs, reason codes, an audit trail and a
+  fairness audit, and reports results openly, including ones that failed.
+skills:
+- group: domain
+  lead:
+  - Credit Risk Decisioning
+  - Regulatory Compliance (CBN/NDPA)
+- group: stats
+  lead:
+  - Logistic Regression
+  - WOE Scorecards
+  - Statistical Inference
+  - Experiment Design
+- group: data
+  lead:
+  - SQL
+  - Pandas
+- group: eng
+  lead:
+  - Python
+- ml
+projects:
+- id: credit
+  bullets:
+  - system
+  - calib
+  - fairness
+- id: uplift
+  bullets:
+  - findings
+  - eval
+- id: rag
+  bullets:
+  - system
+experience:
+  niser:
+  - audit
+  sqi:
+  - teach
+  - tools
