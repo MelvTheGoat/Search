@@ -1,0 +1,56 @@
+job_id: 18538
+company: Experian
+title: Data Modeler
+headline: risk
+summary: Credit risk modeller with a B.Sc. in Statistics who builds scorecards judged on calibration. Built a credit
+  decisioning system comparing gradient boosting with a WOE-binned logistic scorecard, with calibrated default
+  probabilities, cost-optimal cutoffs, reason codes and a fairness audit, plus backtesting and drift monitoring.
+skills:
+- group: stats
+  lead:
+  - Logistic Regression
+  - WOE Scorecards
+  - Statistical Inference
+  - Time-Series Backtesting
+- group: ml
+  lead:
+  - XGBoost
+  - LightGBM
+  - Scikit-learn
+  - SHAP
+  - Model Calibration (Isotonic Regression, Temperature Scaling)
+- group: domain
+  lead:
+  - Credit Risk Decisioning
+- group: data
+  lead:
+  - SQL
+  - Pandas
+  - NumPy
+- group: eng
+  lead:
+  - Python
+  - Evidently
+- ai
+projects:
+- id: credit
+  bullets:
+  - system
+  - calib
+  - fairness
+- id: forecast
+  bullets:
+  - validation
+  - system
+- id: fraud
+  bullets:
+  - imbalance
+- id: churn
+  bullets:
+  - model
+experience:
+  sqi:
+  - teach
+  - tools
+  niser:
+  - audit

@@ -1,0 +1,44 @@
+job_id: 13344
+company: Point72
+title: Quantitative Developer Intern
+headline: quant
+summary: Statistics graduate enrolled in a Professional Diploma in Artificial Intelligence who writes tested Python.
+  Built an orchestrated research pipeline with rolling-origin backtesting and leakage tests, a ledger API with full test
+  coverage, and a match predictor backtested gameweek by gameweek.
+skills:
+- group: eng
+  lead:
+  - Python
+  - SQL
+  - Docker
+  - Prefect
+  - DuckDB
+  - Git
+- group: stats
+  lead:
+  - Time-Series Backtesting
+  - Statistical Inference
+- group: ml
+  lead:
+  - LightGBM
+  - Scikit-learn
+- domain
+projects:
+- id: forecast
+  bullets:
+  - system
+  - validation
+- id: ledger
+  bullets:
+  - tests
+  - locking
+- id: epl
+  bullets:
+  - model
+  - backtest
+experience:
+  sqi:
+  - teach
+  - tools
+  niser:
+  - audit

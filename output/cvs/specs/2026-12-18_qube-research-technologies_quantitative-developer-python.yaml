@@ -1,0 +1,47 @@
+job_id: 3273
+company: Qube Research & Technologies
+title: Quantitative Developer, Python
+headline: backend
+summary: Python engineer with a B.Sc. in Statistics who builds reliable, tested systems. Built a resilient data layer with
+  rate limits, retries and graceful failure, a load tested ledger API with full test coverage on real databases, and
+  low latency model serving through ONNX Runtime.
+skills:
+- group: eng
+  lead:
+  - Python
+  - PostgreSQL
+  - Redis
+  - FastAPI
+  - Docker
+  - Pytest
+  - CI/CD (GitHub Actions)
+- group: ai
+  lead:
+  - ONNX Runtime
+- group: domain
+  lead:
+  - Double-Entry Ledgers and Idempotency
+- ml
+- stats
+projects:
+- id: ledger
+  bullets:
+  - system
+  - load
+  - locking
+  - tests
+- id: web3
+  bullets:
+  - http
+- id: fraud
+  bullets:
+  - deploy
+- id: forecast
+  bullets:
+  - system
+experience:
+  sqi:
+  - teach
+  - tools
+  niser:
+  - audit

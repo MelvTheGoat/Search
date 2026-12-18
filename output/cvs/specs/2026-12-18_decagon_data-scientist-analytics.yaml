@@ -1,0 +1,47 @@
+job_id: 11218
+company: Decagon
+title: Data Scientist, Analytics
+headline: data_eng
+summary: Data scientist with a B.Sc. in Statistics who reconciles records across systems and explains every
+  discrepancy. Built a reconciliation system that matches webhooks with settlement files and gives reviewers an audit
+  trail, an orchestrated dbt and DuckDB pipeline with tests, and an evaluation that localises failures by component.
+skills:
+- group: domain
+  lead:
+  - Payment Reconciliation
+- group: eng
+  lead:
+  - SQL
+  - Python
+  - dbt-core
+  - DuckDB
+  - Prefect
+  - PostgreSQL
+- group: stats
+  lead:
+  - Statistical Inference
+  - Experiment Design
+- group: ai
+  lead:
+  - LLM Evaluation and Guardrails
+- ml
+projects:
+- id: reckon
+  bullets:
+  - system
+  - pipeline
+  - review
+  - ops
+- id: forecast
+  bullets:
+  - system
+  - validation
+- id: rag
+  bullets:
+  - eval
+experience:
+  sqi:
+  - teach
+  - tools
+  niser:
+  - audit

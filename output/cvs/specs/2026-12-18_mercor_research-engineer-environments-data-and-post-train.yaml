@@ -1,0 +1,47 @@
+job_id: 9568
+company: Mercor
+title: Research Engineer, Environments, Data and Post-Training
+headline: llm
+summary: AI engineer with a B.Sc. in Statistics who builds evaluations and checks what the metrics really say. Built a
+  labelled golden set scoring retrieval and generation separately, traced a weak score to the judge rather than the
+  system, built an MCP tool server with a record and replay harness, and trained sequence models in PyTorch.
+skills:
+- group: ai
+  lead:
+  - LLM Evaluation and Guardrails
+  - Retrieval-Augmented Generation (RAG)
+  - Model Context Protocol (MCP)
+  - Hugging Face
+- group: ml
+  lead:
+  - PyTorch
+  - Sequence Models (GRU, TCN, Transformers)
+  - Deep Learning
+- group: eng
+  lead:
+  - Python
+  - SQL
+  - FastAPI
+  - GCP Cloud Run
+- stats
+- domain
+projects:
+- id: rag
+  bullets:
+  - eval
+  - system
+  - safety
+- id: web3
+  bullets:
+  - system
+  - eval
+- id: fraud
+  bullets:
+  - models
+  - bench
+experience:
+  sqi:
+  - teach
+  - tools
+  niser:
+  - audit
